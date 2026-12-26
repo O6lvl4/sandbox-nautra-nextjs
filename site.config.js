@@ -14,8 +14,8 @@ export default {
   // What comes up in turn: how many pieces of arm64 code Nautra has translated by then (measured,
   // for the picture only), and what the server prints when it has.
   steps: [
-    { part: 'node', count: 18960, until: 'Ready in', say: { en: 'Starting Node.js', ja: 'Node.js を起動しています', zh: '正在启动 Node.js' } },
-    { part: 'app', count: 23470, say: { en: 'Next.js is making the first page', ja: 'Next.js が最初のページを作っています', zh: 'Next.js 正在生成首页' } }
+    { part: 'node', count: 11350, until: 'Ready in', say: { en: 'Starting Node.js', ja: 'Node.js を起動しています', zh: '正在启动 Node.js' } },
+    { part: 'app', count: 14290, say: { en: 'Next.js is making the first page', ja: 'Next.js が最初のページを作っています', zh: 'Next.js 正在生成首页' } }
   ],
   parts: [
     { id: 'screen', name: { en: 'Screen', ja: '画面', zh: '画面' }, about: { en: 'React takes over from here', ja: 'React が引き継いで動く', zh: '由 React 接管运行' }, colors: ['#ffffff', '#d5d0e2', '#c1bbd2'] },
