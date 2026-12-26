@@ -1,1 +1,1 @@
-export default { output: 'standalone', basePath: '/sandbox-nautra-nextjs/app', images: { unoptimized: true } };
+export default { output: 'standalone', basePath: '/app', images: { unoptimized: true } };
