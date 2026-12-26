@@ -2,6 +2,14 @@
   "ID": "sandbox-nautra-nextjs",
   "NAME": "Next.js",
   "ACCENT": "#111111",
-  "HINT": "データはこのタブの中だけ。再読み込みで最初に戻ります",
-  "HELP": "サーバーはありません。公式の Node.js イメージに載せた Next.js が、このタブの中で動きます。Server Actions で送った内容は SQLite に入ります。初回は約75 MB を読み込みます。"
+  "HINT": {
+    "en": "The data lives in this tab only; reloading resets it",
+    "ja": "データはこのタブの中だけ。再読み込みで最初に戻ります",
+    "zh": "数据只保存在此标签页，刷新后恢复初始状态"
+  },
+  "HELP": {
+    "en": "There is no server. Next.js, on the official Node.js image, runs inside this tab. What its Server Actions receive goes into SQLite. The first visit downloads about 75 MB.",
+    "ja": "サーバーはありません。公式の Node.js イメージに載せた Next.js が、このタブの中で動きます。Server Actions で送った内容は SQLite に入ります。初回は約75 MB を読み込みます。",
+    "zh": "没有服务器。基于官方 Node.js 镜像的 Next.js 就在此标签页中运行。通过 Server Actions 提交的内容会存入 SQLite。首次访问需下载约 75 MB。"
+  }
 }

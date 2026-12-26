@@ -2,6 +2,7 @@ import { revalidatePath } from 'next/cache';
 import { version } from 'next/package.json';
 import { db } from './db';
 import Clock from './clock';
+import { speak } from './words';
 
 export const dynamic = 'force-dynamic';
 
@@ -22,22 +23,23 @@ async function remove(form) {
   revalidatePath('/');
 }
 
-export default function Page() {
+export default async function Page() {
+  const { words } = await speak();
   const rows = db().prepare('select * from todo order by id').all();
   return (
     <main>
-      <h1>やること</h1>
-      <form action={add} className="add"><input name="title" aria-label="やること" placeholder="やることを書く" /><button>追加</button></form>
+      <h1>{words.list}</h1>
+      <form action={add} className="add"><input name="title" aria-label={words.write} placeholder={words.write} /><button>{words.add}</button></form>
       <ul>
         {rows.map(({ id, title, done }) => (
           <li key={id} className={done ? 'done' : ''}>
-            <form action={toggle}><input type="hidden" name="id" value={id} /><button aria-label={done ? '未完了に戻す' : '完了にする'} className="check">{done ? '✓' : ''}</button></form>
+            <form action={toggle}><input type="hidden" name="id" value={id} /><button aria-label={done ? words.undo : words.finish} className="check">{done ? '✓' : ''}</button></form>
             <span>{title}</span>
-            <form action={remove}><input type="hidden" name="id" value={id} /><button className="remove">削除</button></form>
+            <form action={remove}><input type="hidden" name="id" value={id} /><button className="remove">{words.remove}</button></form>
           </li>
         ))}
       </ul>
-      <footer>Next.js {version}、Node.js {process.version}（{process.platform} {process.arch}）<br /><Clock /></footer>
+      <footer>Next.js {version} / Node.js {process.version} ({process.platform} {process.arch})<br /><Clock words={words.open} /></footer>
     </main>
   );
 }
