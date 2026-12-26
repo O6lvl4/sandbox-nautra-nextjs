@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;color:#111;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 24px}h1{margin:0 0 20px;font-size:36px}
+.add{display:flex;gap:8px}.add input{flex:1;min-width:0;height:46px;padding:0 14px;border:1px solid #999;border-radius:8px;font:inherit}
+button{min-height:46px;padding:0 20px;border:0;border-radius:8px;background:#111;color:#fff;font:inherit;cursor:pointer}
+ul{margin:28px 0;padding:0;list-style:none}li{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid #ddd}li span{flex:1;min-width:0}
+.check{width:44px;padding:0;border:2px solid #111;background:#fff;color:#111}.done span{color:#767676;text-decoration:line-through}.remove{background:#fff;color:#b00020}footer{color:#666;font-size:14px}

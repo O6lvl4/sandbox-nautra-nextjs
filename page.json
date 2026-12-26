@@ -1,0 +1,7 @@
+{
+  "ID": "sandbox-nautra-nextjs",
+  "NAME": "Next.js",
+  "ACCENT": "#111111",
+  "HINT": "データはこのタブの中だけ。再読み込みで最初に戻ります",
+  "HELP": "サーバーはありません。公式の Node.js イメージに載せた Next.js が、このタブの中で動きます。Server Actions で送った内容は SQLite に入ります。初回は約75 MB を読み込みます。"
+}

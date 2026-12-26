@@ -1,0 +1,1 @@
+[["alpine-minirootfs|apk", "linux"], ["COPY /app/.next|^WORKDIR", "app"], ["", "node"]]
