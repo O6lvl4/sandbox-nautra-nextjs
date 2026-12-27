@@ -2,7 +2,7 @@
 
 [English](README.md) | 日本語 | [中文](README.zh.md)
 
-**試す：https://nextjs.nautra.dev/**（パソコンの新しい Chrome か Edge で開いてください）
+**試す：https://sandbox-nextjs.nautra.dev/**（パソコンの新しい Chrome か Edge で開いてください）
 
 `node:24-alpine` で動く Next.js 16 のやることリスト。Server Actions で Node.js 内蔵の SQLite に保存するものです。Wasm 用に作り直さず、Linux のイメージのままブラウザのタブの中で動きます。サーバーはありません。
 

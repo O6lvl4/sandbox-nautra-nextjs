@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md) | [中文](README.zh.md)
 
-**Try it: https://nextjs.nautra.dev/** (a recent Chrome or Edge on a computer)
+**Try it: https://sandbox-nextjs.nautra.dev/** (a recent Chrome or Edge on a computer)
 
 A to-do list: Next.js 16 on `node:24-alpine`, whose Server Actions save to Node.js's own SQLite. It runs inside a browser tab from its Linux image, without a build for WebAssembly and without a server.
 
