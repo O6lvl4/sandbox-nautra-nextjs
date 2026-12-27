@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md) | [中文](README.zh.md)
 
-**Try it: https://o6lvl4.github.io/sandbox-nautra-nextjs/** (a recent Chrome or Edge on a computer)
+**Try it: https://nextjs.nautra.dev/** (a recent Chrome or Edge on a computer)
 
 A to-do list: Next.js 16 on `node:24-alpine`, whose Server Actions save to Node.js's own SQLite. It runs inside a browser tab from its Linux image, without a build for WebAssembly and without a server.
 
@@ -12,7 +12,7 @@ You can add, finish and delete items. The data lives in the tab only, and reload
 
 1. The page downloads an arm64 Linux image as static files.
 2. [Nautra](https://github.com/nautrahq/nautra), in a Web Worker, starts the image and translates its arm64 code to WebAssembly as it runs.
-3. A service worker takes every request under `/sandbox-nautra-nextjs/app/` and hands it over HTTP to the server inside the image.
+3. A service worker takes every request under `/app/` and hands it over HTTP to the server inside the image.
 
 It needs JSPI, a feature of WebAssembly.
 
